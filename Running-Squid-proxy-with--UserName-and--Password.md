@@ -5,7 +5,9 @@ It's very easy to run  Squid proxy as a docker command or add it as a service in
 
 **Running as Docker  run** 
 
-` >docker run --name squid_proxy -d --restart=always  --publish 3128:3128 -p 2222:22 -e SQUID_USER=qwerty -e SQUID_PASS=iddqd  --volume /var/spool/squid thelebster/docker-squid-simple-proxy `
+````
+ >docker run --name squid_proxy -d --restart=always  --publish 3128:3128 -p 2222:22 -e SQUID_USER=qwerty -e SQUID_PASS=iddqd  --volume /var/spool/squid thelebster/docker-squid-simple-proxy 
+````
 
 **Integrate in docker-compose**
 
