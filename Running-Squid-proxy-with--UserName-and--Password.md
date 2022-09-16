@@ -9,7 +9,8 @@ It's very easy to run  Squid proxy as a docker command or add it as a service in
 
 **Integrate in docker-compose**
 
-`  services:
+````
+  services:
     squid:
       image: thelebster/docker-squid-simple-proxy
       ports:
@@ -18,5 +19,6 @@ It's very easy to run  Squid proxy as a docker command or add it as a service in
         - SQUID_USER
         - SQUID_PASS
       volumes:
-        - ./squid/logs:/var/spool/squid`
+        - ./squid/logs:/var/spool/squid
+````
 
