@@ -25,6 +25,10 @@ We need to set up and initialize our  FirebaseOption with the proxy setting.
                                 HttpTransportFactory httpTransportFactory = () -> mHttpTransport ;
 				GoogleCredentials cred = GoogleCredentials.fromStream(stream, httpTransportFactory);
 				options = FirebaseOptions.builder().setCredentials(cred).setHttpTransport(httpTransport).build();
+                                //Initialize app
+                                FirebaseApp app = FirebaseApp.initializeApp(options);
+			         //send  message
+                                FirebaseMessaging.getInstance(app).send(message);;
 ````
 
 
